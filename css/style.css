@@ -1,0 +1,97 @@
+/* 1. Reset e Box-Sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Body */
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* 3. Slides */
+.slide {
+  display: none;
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #111;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.slide.active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 4. Tipografia */
+h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+h2 { font-size: 2rem; margin-bottom: 1rem; }
+h3 { font-size: 1.5rem; margin-bottom: 0.75rem; }
+h4 { font-size: 1.2rem; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+
+/* 5. Texto e Listas */
+p { margin-bottom: 1rem; }
+ul, ol {
+  margin: 0.5rem 0 1rem 1.5rem;
+  list-style-position: inside;
+}
+li { margin-bottom: 0.5rem; }
+
+/* 6. Figuras e Imagens */
+img {
+  max-width: 80%;
+  height: auto;
+  display: block;
+  margin: 1.5rem auto;
+  border-radius: 4px;
+  border: 1px solid #555;
+}
+figcaption {
+  font-size: 0.9rem;
+  color: #ccc;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+/* 7. Tabelas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+th, td {
+  border: 1px solid #555;
+  padding: 0.75rem;
+  text-align: left;
+}
+th { background-color: #222; }
+
+/* 8. Navegação */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+.nav button {
+  background-color: #222;
+  color: #fff;
+  border: 1px solid #444;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.nav button:hover {
+  background-color: #333;
+}
